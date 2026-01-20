@@ -1,0 +1,2 @@
+ 
+Machine learning is major and important part of Data Science

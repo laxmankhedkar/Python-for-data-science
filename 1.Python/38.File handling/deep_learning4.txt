@@ -1,0 +1,3 @@
+Deep learning is part of a broader family of machine learning methods
+based on artificial neural networks with representation learning. Learning can be supervised, semi-supervised or unsupervised.
+Deep learning is ddefined as a part of compuyter science and combination of neural4. networks
